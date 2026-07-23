@@ -2,10 +2,10 @@ apiVersion: vendir.k14s.io/v1alpha1
 directories:
 - contents:
   - git:
-      commitTitle: 'feat: source v1'
-      sha: 699ce3f982120d26f4d9db7a3bffc6e7ebfcaa90
+      commitTitle: 'feat: source v4'
+      sha: 9b8f1ca72fdb5897adfda572fc81843aee7946e5
       tags:
-      - v1.0.0
+      - v1.3.0
     path: .
   path: template/_components
 kind: LockConfig
