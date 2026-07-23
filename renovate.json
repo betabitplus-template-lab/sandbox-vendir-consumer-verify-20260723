@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": [
+    "vendir"
+  ],
+  "onboarding": false,
+  "requireConfig": "required",
+  "dependencyDashboard": false,
+  "prCreation": "immediate"
+}
